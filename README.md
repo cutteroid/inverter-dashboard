@@ -344,7 +344,7 @@ Coordinates are used to fetch weather data from the [Open-Meteo API](https://ope
 
 **DTEK-specific settings** (only when `OUTAGE_PROVIDER=dtek`):
 
-DTEK has no public API, so this provider reads the community feed [outage-data-ua](https://github.com/Baskerville42/outage-data-ua), which mirrors DTEK's published schedules every few minutes. Only definite outages are shown; "possible outage" hours are ignored.
+DTEK has no public API, so this provider reads the community feed [outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua), which mirrors DTEK's published schedules every few minutes. Only definite outages are shown; "possible outage" hours are ignored.
 
 | Variable | Description | Default |
 |----------|-------------|---------|

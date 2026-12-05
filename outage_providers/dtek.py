@@ -3,7 +3,7 @@
 DTEK's own sites (e.g. dtek-krem.com.ua) have no public API and sit behind an
 anti-bot WAF, so this reads the community mirror outage-data-ua, which scrapes
 them every few minutes and republishes DTEK's schedule object as JSON:
-https://github.com/Baskerville42/outage-data-ua
+https://github.com/uapowerguardkit/outage-data-ua
 """
 import os
 import logging
@@ -16,7 +16,7 @@ from outage_providers.base import OutageProvider, OutageFetchError
 logger = logging.getLogger(__name__)
 
 DATA_URL_TEMPLATE = (
-    "https://raw.githubusercontent.com/Baskerville42/outage-data-ua/main/data/{region}.json"
+    "https://raw.githubusercontent.com/uapowerguardkit/outage-data-ua/main/data/{region}.json"
 )
 DEFAULT_REGION = "kyiv-region"
 REGIONS = {
